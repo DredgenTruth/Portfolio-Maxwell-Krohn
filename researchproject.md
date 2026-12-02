@@ -20,8 +20,6 @@ It is my belief that in the current day and age few people think about the logis
 
 # Works Cited
 
-(add HTML code to do the hanging indentation, as seen below)
-
 <style>
   .works-cited {
     margin-left: 2em;
