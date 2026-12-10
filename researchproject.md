@@ -5,6 +5,8 @@ title: Research Project
 
 # Rations Research Project 
 
+[Here is a link to my project!](researchproject.html)
+
 # Abstract
 
 Have you ever wondered what it would be like to fight on an empty stomach? Or to force yourself to go into a dangerous situation fed only with scraps of food you hate? For plenty of soldiers, this isn't a question that they had to ask, it was simply their reality.
