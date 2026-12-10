@@ -5,7 +5,7 @@ title: Research Project
 
 # Rations Research Project 
 
-[Here is a link to my project!](Portfolio-Maxwell-Krohn/researchproject.html](https://dredgentruth.github.io/Portfolio-Maxwell-Krohn/researchproject.html))
+[Here is a link to my project!](https://dredgentruth.github.io/Portfolio-Maxwell-Krohn/researchproject.html)
 
 # Abstract
 
