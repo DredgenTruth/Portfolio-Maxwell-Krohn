@@ -5,7 +5,7 @@ title: Research Project
 
 # Rations Research Project 
 
-[Here is a link to my project!](researchproject.html)
+[Here is a link to my project!](finalproject.html)
 
 # Abstract
 
