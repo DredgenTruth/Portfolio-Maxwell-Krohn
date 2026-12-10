@@ -5,7 +5,7 @@ title: Research Project
 
 # Rations Research Project 
 
-[Here is a link to my project!](researchproject.html)
+[Here is a link to my project!](Portfolio-Maxwell-Krohn/researchproject.html)
 
 # Abstract
 
@@ -42,6 +42,11 @@ ration palatability became a military research priority.</em> Ecology of Food an
 Nutrition, 42(4–5), 325–356. https://doi.org/10.1080/0367024030247805
 </p>
 
+
+<p class="works-cited">
+Maconochie Tinned [[Ration]]. Available through: Adam Matthew, Marlborough, The First World War, http://www.firstworldwar.amdigital.co.uk/Documents/Details/EPH_004379 [Accessed October 20, 2026].
+</p>
+
 <p class="works-cited">
 McClung, H. L., Armstrong, N. J., Hennigar, S. R., Staab, J. S., Montain, S. J., & Karl, J. P.
 (2020). <em>Randomized Trial Comparing Consumption of Military Rations to Usual
@@ -61,4 +66,5 @@ Svihus, B., & Lerfall, J. (2025). <em>Military rations: Nutritional, sensorial a
 technological quality and their effects on military physical exercise in extreme
 environments.</em> Nutrition Research Reviews, 38(1), 324–337.
 https://doi.org/10.1017/S0954422424000246
+
 
